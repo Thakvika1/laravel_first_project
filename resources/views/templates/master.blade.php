@@ -33,7 +33,7 @@
 
         @include('templates.sidebar')
 
-        <main class="app-main">
+        <main class="app-main p-3">
             @yield('content')
 
 

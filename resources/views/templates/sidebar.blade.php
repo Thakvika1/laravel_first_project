@@ -17,6 +17,13 @@
                                 <p>Home</p>
                             </a>
                         </li>
+                        <li class="nav-item">
+                            <a href={{ route('customer.index') }}
+                                class="nav-link  text-white {{ request()->routeIs('customer.index') ? 'bg-primary' : '' }}">
+                                <i class="nav-icon bi bi-palette"></i>
+                                <p>Customer</p>
+                            </a>
+                        </li>
                         <li class="nav-item {{ request()->routeIs('users.index') ? 'menu-open' : '' }}  ">
                             <a href="#" class="nav-link text-white ">
                                 <i class="nav-icon bi bi-speedometer"></i>
