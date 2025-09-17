@@ -17,16 +17,19 @@ class CustomerController extends Controller
         $customers = DB::table('customers')
             ->leftJoin('customer_types', 'customers.customer_type_id', '=', 'customer_types.id')
             ->select('customers.*', 'customer_types.name as customer_type_name')
-            ->get();
+            ->paginate(10);
 
         // dd($customers);
 
         // insert
-        // DB::table('customers')->insert([
-        //     'name' => 'customer 3',
-        //     'phone' => '098737264',
-        //     'address' => 'address 3'
-        // ]);
+        // for ($i = 1; $i < 50; $i++) {
+        //     DB::table('customers')->insert([
+        //         'name' => 'customer ' . $i,
+        //         'phone' => rand(100000000, 999999999),
+        //         'address' => 'address' . $i,
+        //     ]);
+        // }
+
 
         // update
         // DB::table('customers')->where('id', 1)->update([

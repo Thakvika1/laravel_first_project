@@ -29,6 +29,9 @@
                     @endforeach
                 </tbody>
             </table>
+            <div class="my-3">
+                {{ $customers->links('pagination::bootstrap-5') }}
+            </div>
         </div>
     </div>
 @endsection
