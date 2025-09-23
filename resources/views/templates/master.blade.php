@@ -33,8 +33,11 @@
 
         @include('templates.sidebar')
 
-        <main class="app-main p-3">
-            @yield('content')
+        <main class="app-main p-4">
+            <div class="container-fruid">
+                @include('templates.alert')
+                @yield('content')
+            </div>
 
 
         </main>
@@ -49,6 +52,7 @@
 
     @include('templates.script')
     @yield('js')
+    @stack('js')
 
 </body>
 
